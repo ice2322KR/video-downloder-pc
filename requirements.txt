@@ -1,0 +1,5 @@
+# 동영상 다운로드 엔진 (핵심 라이브러리)
+yt-dlp>=2024.1.1
+
+# Windows 실행 파일(.exe) 빌드 도구 (build_exe.bat 에서 사용)
+pyinstaller>=6.0.0
